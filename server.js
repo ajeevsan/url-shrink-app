@@ -9,7 +9,7 @@ app.use(cors())
 const connectDB = require('./config/mongoConnect')
 const { connectRedis } = require('./config/redisConnect')
 
-const PORT = process.env.PORT
+const PORT = process.env.PORT || 3000
 
 const routes = require('./routes/routes')
 app.use('/', routes)
